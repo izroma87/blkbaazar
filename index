@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Thank You – ArtyShea at BLKBaazar</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff8f5;
+      color: #333;
+    }
+    header {
+      background-color: #8f3e4d;
+      color: white;
+      padding: 25px 15px;
+      text-align: center;
+    }
+    header img {
+      max-height: 70px;
+      margin-bottom: 10px;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+    }
+    h2 {
+      margin-top: 40px;
+      color: #8f3e4d;
+      border-bottom: 2px solid #8f3e4d;
+      padding-bottom: 5px;
+    }
+    .coupon {
+      background: #ffeaea;
+      padding: 15px;
+      margin: 20px 0;
+      border-left: 5px solid #8f3e4d;
+      font-size: 1.2em;
+      border-radius: 5px;
+      font-weight: bold;
+      text-align: center;
+    }
+    .contact {
+      background: #fceced;
+      padding: 15px;
+      border-radius: 5px;
+    }
+    a {
+      color: #b54760;
+    }
+    .footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      background-color: #f4e1e3;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="logo.png" alt="ArtyShea Logo" />
+    <h1>Thank You for Supporting BLKBaazar!</h1>
+    <p>We appreciate you for showing love to Black-owned businesses today</p>
+  </header>
+
+  <div class="container">
+    <section>
+      <h2>🌸 Special Thanks from ArtyShea</h2>
+      <p>Your support means the world. Whether you purchased self-care products or simply stopped by, thank you for pouring into a brand built on love, art, and empowerment.</p>
+      <p>To show our appreciation, please enjoy an exclusive discount below:</p>
+
+      <div class="coupon">
+        🎁 Use code <strong>BLKLOVE30</strong> for 30% OFF your next order!  
+        <br>Expires: <em>November 30, 2025</em>
+      </div>
+    </section>
+
+    <section class="contact">
+      <h2>📲 Stay Connected</h2>
+      <p><strong>Website:</strong> <a href="https://www.artyshea.com" target="_blank">www.artyshea.com</a></p>
+      <p><strong>Instagram:</strong> <a href="https://instagram.com/artysheallc" target="_blank">@artysheallc</a></p>
+      <p><strong>Email:</strong> <a href="mailto:artysheallc@gmail.com">artysheallc@gmail.com</a></p>
+    </section>
+
+    <div class="footer">
+      &copy; 2025 ArtyShea LLC – Bridging Creativity with Self Care.
+    </div>
+  </div>
+
+</body>
+</html>
