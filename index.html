@@ -19,9 +19,14 @@
       text-align: center;
     }
     header img {
-      max-height: 70px;
-      margin-bottom: 10px;
-    }
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  margin-bottom: 15px;
+  opacity: 0;
+  animation: fadeIn 1.5s ease-out forwards;
+}
+
     .container {
       max-width: 800px;
       margin: auto;
@@ -58,6 +63,11 @@
       background-color: #f4e1e3;
       margin-top: 40px;
     }
+    @keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(-10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
   </style>
 </head>
 <body>
